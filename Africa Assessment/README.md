@@ -10,7 +10,7 @@ For more information about this report, see: https://www.ipbes.net/assessment-re
 
 For the full report, see: https://doi.org/10.5281/zenodo.3236067
 
-For information on how to cite the ECA report, see: https://ict.ipbes.net/ipbes-ict-guide/data-and-knowledge-management/technical-guidelines/suggested-citations#vii.-global-assessment-1
+For information on how to cite the AFA report, see: https://ict.ipbes.net/ipbes-ict-guide/data-and-knowledge-management/technical-guidelines/suggested-citations#vii.-global-assessment-1
 
 
 ### Contact
