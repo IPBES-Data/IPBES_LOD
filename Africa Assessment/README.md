@@ -1,4 +1,4 @@
-This directory contains the IPBES Regional Assessment for Africa (AFA) in LOD format. DOI: 
+This directory contains the IPBES Regional Assessment for Africa (AFA) in LOD format. DOI: https://doi.org/10.5281/zenodo.25003659
 
 
 The structure of the file follows the IPBES ontology version 06:

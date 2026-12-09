@@ -1,4 +1,4 @@
-This directory contains the IPBES Regional Assessment for the America (AMA) in LOD format. DOI: 
+This directory contains the IPBES Regional Assessment for the America (AMA) in LOD format. DOI: https://doi.org/10.5281/zenodo.25003284
 
 
 The structure of the file follows the IPBES ontology version 06:
